@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(0deg, #2a065c 0%, #090114 100%);
+    min-height: 100vh;
+    width: 100%; 
+    overflow-x: hidden; 
+}
+
+.boxdabox {
+    display: flex;
+    width: 100%;       
+    min-height: 100vh;
+    align-items: center;    
+    justify-content: center; 
+}
+
+.box {
+    background-color: #ffffffd5;
+    width: 90%;
+    max-width: 500px; 
+    height: auto;
+    border-radius: 60px;
+    margin: 20px;     
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+
+header h1 {
+    margin: 60px 0px 0px 0px;
+    font-size: 40px;
+}
+
+.foto-perfil {
+    width: 160px;
+    height: 160px;
+    background: #7019c2;
+    background: linear-gradient(210deg, rgba(112, 25, 194, 1) 0%, rgba(152, 87, 199, 1) 50%, rgba(237, 221, 83, 1) 100%);
+    margin: 20px auto;
+    border-radius: 85px;
+}
+
+p {
+    margin: 20px 0px 20px 0px;
+}
+
+button {
+    display: flex;
+    flex-direction: row;
+    margin: 15px 10px 30px 0px;
+    cursor: pointer;
+    border: none;
+    background-color: aliceblue;
+    border-radius: 25px;
+    padding: 15px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.botoes {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
